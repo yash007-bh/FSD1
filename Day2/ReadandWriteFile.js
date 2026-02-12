@@ -1,19 +1,24 @@
 import fs from "fs";
 
-export const appendFileSync = (path, data) => {
+const appendFileSync = (path, data) => {
   try {
-    fs.appendFileSync(path, data);
+    fs.appendFileSync(file, data);
     console.log("Data has been appended successfully.");
   } catch (error) {
     console.log("unable to append file");
   }
 };
+appendFileSync(
+  "./example.txt",
+  "This data has been appended through sync fun of fs",
+);
 
 export const writeFileSync = (path, data) => {
   try {
     fs.writeFileSync(path, data);
     console.log("Data has been successfully written...");
   } catch (error) {
+    4;
     console.log("unable to write data");
   }
 };
